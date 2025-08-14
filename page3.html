@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>as if</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #e4dcdc;
+            position: relative; /* allows absolute positioning inside */
+        }
+        a {
+            position: absolute;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 2rem;
+            color: rgb(125, 50, 125);
+        }
+        a:hover {
+            color: rgb(112, 72, 72);
+        }
+    </style>
+</head>
+<body>
+    <a id="randomLink" href="page4.html">hereee dude....</a>
+
+    <script>
+        const link = document.getElementById("randomLink");
+        const maxX = window.innerWidth - 150; // link width margin
+        const maxY = window.innerHeight - 50; // link height margin
+
+        const randomX = Math.floor(Math.random() * maxX);
+        const randomY = Math.floor(Math.random() * maxY);
+
+        link.style.left = randomX + "px";
+        link.style.top = randomY + "px";
+    </script>
+</body>
+</html>
